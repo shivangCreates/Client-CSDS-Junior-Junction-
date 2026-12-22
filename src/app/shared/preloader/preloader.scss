@@ -1,0 +1,73 @@
+:host {
+  display: contents;
+}
+
+.preloader {
+  position: fixed;
+  z-index: 2000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: var(--color-background);
+  opacity: 1;
+  transition: opacity 250ms ease, visibility 250ms ease;
+}
+
+.preloader--hidden {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.preloader__card {
+  display: grid;
+  justify-items: center;
+  padding: 2rem 2.5rem;
+  border-radius: var(--radius-card);
+  background: var(--color-white);
+  box-shadow: var(--shadow-card);
+
+  p {
+    margin-top: 0.85rem;
+    color: var(--color-blue);
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+}
+
+.preloader__logo {
+  width: 6.5rem;
+  height: 5rem;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 5px rgb(20 51 107 / 14%));
+  animation: logo-bounce 750ms ease both;
+}
+
+.preloader__ball {
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-top: 1rem;
+  border-radius: 50%;
+  background: var(--color-orange);
+  animation: ball-bounce 650ms ease-in-out infinite alternate;
+}
+
+@keyframes logo-bounce {
+  0% { opacity: 0; transform: translateY(-1rem) scale(0.85); }
+  70% { opacity: 1; transform: translateY(0.2rem) scale(1.04); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+@keyframes ball-bounce {
+  to { transform: translateY(-0.55rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader,
+  .preloader__logo,
+  .preloader__ball {
+    animation: none;
+    transition: none;
+  }
+}

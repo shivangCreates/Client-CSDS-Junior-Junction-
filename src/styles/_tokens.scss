@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light;
+
+  --color-blue: #1f4e9c;
+  --color-navy: #14336b;
+  --color-yellow: #ffc20e;
+  --color-green: #2e9e4f;
+  --color-orange: #f7941d;
+  --color-white: #ffffff;
+  --color-background: #f4f9ff;
+  --color-text: #25334a;
+  --color-muted: #58677c;
+  --color-border: #dce8f6;
+
+  --font-heading: 'Baloo 2', 'Trebuchet MS', sans-serif;
+  --font-body: 'Nunito', 'Segoe UI', sans-serif;
+
+  --radius-card: 1.75rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 0.75rem 2rem rgb(20 51 107 / 10%);
+  --shadow-card-hover: 0 1rem 2.5rem rgb(20 51 107 / 16%);
+  --content-width: 75rem;
+
+  --space-section: clamp(4rem, 8vw, 7rem);
+}

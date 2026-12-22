@@ -1,0 +1,212 @@
+{
+  "_todo": "TODO: Replace draft school copy, sample metrics, testimonials, event dates and image selections with school-approved content before launch.",
+  "hero": {
+    "eyebrow": "A happy place to learn, play and grow",
+    "headlinePrefix": "Where Little Minds",
+    "headlineHighlight": "Begin to Shine",
+    "description": "A warm, playful early-years home where curiosity is celebrated, friendships bloom and every little milestone matters.",
+    "image": "hero-creative-learning.png",
+    "imageAlt": "Two CSDS Junior Junction children create artwork and a colourful rocket together."
+  },
+  "centreHead": {
+    "eyebrow": "Welcome to CSD Sahara Junior Junction",
+    "title": "A nurturing beginning for every child",
+    "intro": "With over 18 years of experience working with young children, our Centre Head believes every child deserves a safe, joyful and nurturing environment in which to learn, explore and grow. At CSD Sahara, Sector C, Aliganj, we focus on holistic development through play-based learning, creativity, confidence-building and essential life skills.",
+    "name": "Monica Chaturvedi",
+    "role": "CSD Sahara Junior Junction",
+    "image": "/assets/centre-head-portrait.png"
+  },
+  "programs": [
+    {
+      "name": "Playgroup",
+      "age": "2–3 years",
+      "description": "A gentle first step into a happy world of songs, stories, sensory play and new friendships.",
+      "theme": "yellow",
+      "image": "/assets/program-playgroup.png",
+      "imageAlt": "A cheerful child enjoying a playful balancing activity.",
+      "imageFit": "contain"
+    },
+    {
+      "name": "Nursery",
+      "age": "3–4 years",
+      "description": "Curiosity takes the lead as little learners explore language, numbers, art and the world around them.",
+      "theme": "green",
+      "image": "/assets/program-nursery.png",
+      "imageAlt": "A smiling girl holding a favourite storybook.",
+      "imageFit": "contain"
+    },
+    {
+      "name": "Junior KG",
+      "age": "4–5 years",
+      "description": "Playful projects and guided discovery build confidence, creativity and early learning skills.",
+      "theme": "orange",
+      "image": "/assets/program-junior-kg.png",
+      "imageAlt": "A happy child riding a colourful toy elephant.",
+      "imageFit": "contain"
+    },
+    {
+      "name": "Senior KG",
+      "age": "5–6 years",
+      "description": "A joyful bridge to primary school, with growing independence and a strong foundation for learning.",
+      "theme": "blue",
+      "image": "/assets/program-senior-kg.png",
+      "imageAlt": "A young girl smiling as she swings at play.",
+      "imageFit": "contain"
+    },
+    {
+      "name": "Day Care",
+      "age": "Ages 2–6",
+      "description": "A caring, comfortable space for play, rest and connection throughout the day.",
+      "theme": "pink",
+      "image": "/assets/WhatsApp Image 2026-12-12 at 11.52.38 AM.jpeg",
+      "imageAlt": "The school's colourful daycare room with child-sized beds and a soft play mat.",
+      "imageFit": "cover"
+    }
+  ],
+  "features": [
+    {
+      "title": "A safe, caring campus",
+      "description": "Thoughtful routines and caring adults help children feel secure, seen and ready to explore.",
+      "icon": "bi-shield-check"
+    },
+    {
+      "title": "CCTV monitoring",
+      "description": "CCTV coverage supports a watchful and responsible school environment.",
+      "icon": "bi-camera-video-fill"
+    },
+    {
+      "title": "Caring teachers",
+      "description": "Our educators guide each child with patience, encouragement and warmth.",
+      "icon": "bi-person-hearts"
+    },
+    {
+      "title": "Learning by doing",
+      "description": "Stories, movement, art and hands-on discovery make each day meaningful.",
+      "icon": "bi-puzzle-fill"
+    },
+    {
+      "title": "Healthy daily habits",
+      "description": "Clean spaces and gentle routines help children practise healthy habits.",
+      "icon": "bi-droplet-half"
+    },
+    {
+      "title": "Parent app updates",
+      "description": "A simple way for families to stay close to classroom moments and everyday milestones.",
+      "icon": "bi-chat-heart-fill"
+    }
+  ],
+  "timeline": [
+    {
+      "time": "9:00 AM",
+      "title": "A cheerful hello",
+      "description": "We settle in, greet our friends and get ready for the day.",
+      "icon": "bi-sunrise-fill"
+    },
+    {
+      "time": "9:30 AM",
+      "title": "Circle time",
+      "description": "Songs, stories and conversations bring our little group together.",
+      "icon": "bi-music-note-beamed"
+    },
+    {
+      "time": "10:00 AM",
+      "title": "Explore and discover",
+      "description": "Children learn through guided play, creative projects and curious questions.",
+      "icon": "bi-palette-fill"
+    },
+    {
+      "time": "11:00 AM",
+      "title": "Move, play and recharge",
+      "description": "Active play and a snack break give growing bodies and minds a little reset.",
+      "icon": "bi-balloon-fill"
+    },
+    {
+      "time": "11:40 AM",
+      "title": "A happy goodbye",
+      "description": "We share our favourite moments and head home proud of what we learned.",
+      "icon": "bi-house-heart-fill"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "WhatsApp Image 2026-12-12 at 11.50.35 AM.jpeg",
+      "alt": "A bright indoor play space with toys and room to move.",
+      "label": "Our play space",
+      "width": 1200,
+      "height": 1599
+    },
+    {
+      "image": "WhatsApp Image 2026-12-12 at 11.50.33 AM.jpeg",
+      "alt": "A child taking part in a colourful classroom celebration.",
+      "label": "Little celebrations",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "WhatsApp Image 2026-12-12 at 11.52.38 AM.jpeg",
+      "alt": "A comfortable daycare room arranged for rest and quiet time.",
+      "label": "Day care",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "The caring atmosphere makes every new day feel exciting. Our little one comes home with a story to share.",
+      "name": "A Junior KG family",
+      "relation": "Draft parent note",
+      "initials": "JF"
+    },
+    {
+      "quote": "We love seeing confidence grow through play, creativity and the friendships made along the way.",
+      "name": "A Nursery family",
+      "relation": "Draft parent note",
+      "initials": "NF"
+    },
+    {
+      "quote": "A warm team, cheerful activities and a place where our child feels right at home.",
+      "name": "A Playgroup family",
+      "relation": "Draft parent note",
+      "initials": "PF"
+    }
+  ],
+  "events": [
+    {
+      "date": "22",
+      "month": "DEC",
+      "title": "Winter Celebration",
+      "description": "A day of festive stories, joyful songs and shared classroom fun.",
+      "icon": "bi-snow2"
+    },
+    {
+      "date": "12",
+      "month": "JAN",
+      "title": "Little Steps Sports Day",
+      "description": "Cheering, movement and playful activities for our young learners.",
+      "icon": "bi-trophy-fill"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are the school timings?",
+      "answer": "Our school day runs from 9:00 AM to 12:00 PM. Day care is available from 9:00 AM to 7:00 PM."
+    },
+    {
+      "question": "How can I choose the right program?",
+      "answer": "Our team can talk through your child's age, interests and routine to help you explore the best-fit program."
+    },
+    {
+      "question": "Can we visit before applying?",
+      "answer": "Absolutely. Contact us to arrange a visit and get to know the learning spaces and our team."
+    },
+    {
+      "question": "What does a typical day include?",
+      "answer": "Children enjoy a balanced rhythm of welcome time, stories, hands-on activities, movement and play."
+    }
+  ],
+  "finalCta": {
+    "title": "Ready for a bright little beginning?",
+    "description": "Come meet our team, explore the school and see how your child can learn, play and shine.",
+    "buttonLabel": "Book a Visit"
+  }
+}

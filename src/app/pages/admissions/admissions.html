@@ -1,0 +1,146 @@
+@if (content(); as site) {
+  <main class="site-page admissions-page">
+    <header class="site-page__hero site-page__hero--short">
+      <div class="site-page__container site-page__hero-copy" appScrollReveal>
+        <p class="site-page__eyebrow">{{ site.admissions.eyebrow }}</p>
+        <h1>{{ site.admissions.title }}</h1>
+        <p class="site-page__lead">{{ site.admissions.intro }}</p>
+        <a class="site-page__button site-page__button--yellow" href="#admission-enquiry">Start an enquiry <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+      </div>
+    </header>
+
+    <section class="site-page__section">
+      <div class="site-page__container">
+        <header class="site-page__section-heading" appScrollReveal>
+          <p class="site-page__eyebrow">One little step at a time</p>
+          <h2>How to get started</h2>
+        </header>
+        <ol class="admissions-page__steps">
+          @for (step of site.admissions.steps; track step.title; let i = $index) {
+            <li class="admissions-page__step" appScrollReveal>
+              <span class="admissions-page__step-number">{{ i + 1 }}</span>
+              <span class="site-page__icon"><i class="bi" [class]="step.icon" aria-hidden="true"></i></span>
+              <h3>{{ step.title }}</h3>
+              <p>{{ step.description }}</p>
+            </li>
+          }
+        </ol>
+      </div>
+    </section>
+
+    <section class="site-page__section site-page__section--tint">
+      <div class="site-page__container admissions-page__details">
+        <article class="site-page__card" appScrollReveal>
+          <span class="site-page__icon"><i class="bi bi-wallet2" aria-hidden="true"></i></span>
+          <h2>Fee information</h2>
+          <p>{{ site.admissions.feeNote }}</p>
+        </article>
+        <article class="site-page__card" appScrollReveal>
+          <span class="site-page__icon"><i class="bi bi-folder2-open" aria-hidden="true"></i></span>
+          <h2>Helpful documents</h2>
+          <ul class="site-page__check-list">
+            @for (document of site.admissions.documents; track document) {
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>{{ document }}</li>
+            }
+          </ul>
+          <p class="site-page__note">{{ site.admissions.ageNote }}</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="admission-enquiry" class="site-page__section">
+      <div class="site-page__container admissions-page__form-layout">
+        <div class="admissions-page__form-intro" appScrollReveal>
+          <p class="site-page__eyebrow">Tell us about your little learner</p>
+          <h2>Send an admission enquiry</h2>
+          <p>Share a few details and we’ll help you plan the next step.</p>
+          <div class="admissions-page__privacy"><i class="bi bi-shield-lock-fill" aria-hidden="true"></i>{{ site.admissions.privacyNote }}</div>
+        </div>
+
+        <div class="admissions-page__form-card site-page__card" appScrollReveal>
+          @if (isSubmitted()) {
+            <div class="admissions-page__success" role="status">
+              <span class="admissions-page__success-icon"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+              <p class="site-page__eyebrow">Enquiry received</p>
+              <h2>Thank you for reaching out!</h2>
+              <p>Your demo reference is <strong>{{ reference() }}</strong>.</p>
+              <p>This confirmation is local only; it has not been sent to or stored by the school.</p>
+              <button class="site-page__button site-page__button--outline" type="button" (click)="startAnotherEnquiry()">Send another enquiry</button>
+            </div>
+          } @else {
+            <form [formGroup]="form" (ngSubmit)="submitEnquiry()" novalidate>
+              <div class="admissions-page__field-grid">
+                <div class="site-page__field">
+                  <label for="admission-parent">Parent or guardian name <span aria-hidden="true">*</span></label>
+                  <input id="admission-parent" type="text" formControlName="parentName" autocomplete="name" required>
+                  @if (form.controls.parentName.touched && form.controls.parentName.invalid) {
+                    <small class="site-page__field-error">Enter a name up to 80 characters.</small>
+                  }
+                </div>
+                <div class="site-page__field">
+                  <label for="admission-child">Child's name <span aria-hidden="true">*</span></label>
+                  <input id="admission-child" type="text" formControlName="childName" autocomplete="off" required>
+                  @if (form.controls.childName.touched && form.controls.childName.invalid) {
+                    <small class="site-page__field-error">Please enter your child's name.</small>
+                  }
+                </div>
+                <div class="site-page__field">
+                  <label for="admission-age">Child's age <span aria-hidden="true">*</span></label>
+                  <input id="admission-age" type="number" formControlName="childAge" min="2" max="6" step="0.5" required>
+                  @if (form.controls.childAge.touched && form.controls.childAge.invalid) {
+                    <small class="site-page__field-error">Enter an age from 2 to 6 years.</small>
+                  }
+                </div>
+                <div class="site-page__field">
+                  <label for="admission-phone">Phone number <span aria-hidden="true">*</span></label>
+                  <input id="admission-phone" type="tel" formControlName="phone" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number" required>
+                  @if (form.controls.phone.touched && form.controls.phone.invalid) {
+                    <small class="site-page__field-error">Enter a valid 10-digit Indian mobile number.</small>
+                  }
+                </div>
+                <div class="site-page__field">
+                  <label for="admission-email">Email address <span aria-hidden="true">*</span></label>
+                  <input id="admission-email" type="email" formControlName="email" autocomplete="email" required>
+                  @if (form.controls.email.touched && form.controls.email.invalid) {
+                    <small class="site-page__field-error">Enter a valid email address.</small>
+                  }
+                </div>
+                <div class="site-page__field">
+                  <label for="admission-program">Program of interest <span aria-hidden="true">*</span></label>
+                  <select id="admission-program" formControlName="program" required>
+                    <option value="" disabled>Select a program</option>
+                    @for (program of site.programs.items; track program.id) {
+                      <option [value]="program.name">{{ program.name }}</option>
+                    }
+                  </select>
+                  @if (form.controls.program.touched && form.controls.program.invalid) {
+                    <small class="site-page__field-error">Please choose a program.</small>
+                  }
+                </div>
+                <div class="site-page__field admissions-page__field--full">
+                  <label for="admission-message">Message <span class="site-page__optional">(optional)</span></label>
+                  <textarea id="admission-message" formControlName="message" rows="4" maxlength="300"></textarea>
+                  @if (form.controls.message.touched && form.controls.message.invalid) {
+                    <small class="site-page__field-error">Please keep your message under 300 characters.</small>
+                  }
+                </div>
+              </div>
+              @if (submitError()) {
+                <p class="site-page__form-error" role="alert">{{ submitError() }}</p>
+              }
+              <button class="site-page__button site-page__button--yellow admissions-page__submit" type="submit" [disabled]="isSubmitting()">
+                @if (isSubmitting()) { Preparing... } @else { Send demo enquiry }
+                <i class="bi bi-send-fill" aria-hidden="true"></i>
+              </button>
+              <p class="site-page__form-note">Demo only: details are not transmitted or saved. Connect an approved admissions system before launch.</p>
+            </form>
+          }
+        </div>
+      </div>
+    </section>
+  </main>
+} @else if (loadError(); as error) {
+  <main class="site-page site-page__state" role="alert">{{ error }}</main>
+} @else {
+  <main class="site-page site-page__state" aria-busy="true"><span class="site-page__loader"></span><p>Loading admissions information...</p></main>
+}

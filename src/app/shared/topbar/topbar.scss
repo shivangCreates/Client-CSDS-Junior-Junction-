@@ -1,0 +1,119 @@
+:host {
+  display: block;
+}
+
+.topbar {
+  color: var(--color-white);
+  background: var(--color-blue);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.topbar__inner {
+  display: flex;
+  width: min(100% - 2rem, var(--content-width));
+  min-height: 2.65rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 auto;
+}
+
+.topbar__details,
+.topbar__item,
+.topbar__socials {
+  display: flex;
+  align-items: center;
+}
+
+.topbar__details {
+  flex-wrap: wrap;
+  gap: 0.6rem 1.25rem;
+}
+
+.topbar__item {
+  gap: 0.45rem;
+  text-decoration: none;
+}
+
+.topbar__hours {
+  white-space: nowrap;
+}
+
+.topbar__socials {
+  flex-shrink: 0;
+  gap: 0.55rem;
+}
+
+.topbar__social {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--color-blue);
+  background: var(--color-white);
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+
+  &:hover {
+    transform: translateY(-2px) rotate(-8deg) scale(1.08);
+    box-shadow: 0 3px 8px rgb(0 0 0 / 18%);
+  }
+
+  &:focus-visible {
+    outline-color: var(--color-yellow);
+  }
+}
+
+.topbar__social--facebook {
+  color: #1877f2;
+}
+
+.topbar__social--instagram {
+  color: #e4405f;
+}
+
+.topbar__social--youtube {
+  color: #ff0000;
+}
+
+.topbar__social--whatsapp {
+  color: #128c7e;
+}
+
+.topbar__social--maps {
+  color: #4285f4;
+}
+
+@media (max-width: 760px) {
+  .topbar__inner {
+    width: min(100% - 1.25rem, var(--content-width));
+    min-height: 2.5rem;
+  }
+
+  .topbar__details {
+    gap: 0.25rem 0.75rem;
+  }
+
+  .topbar__hours {
+    display: none;
+  }
+}
+
+@media (max-width: 430px) {
+  .topbar {
+    font-size: 0.75rem;
+  }
+
+  .topbar__socials {
+    gap: 0.25rem;
+  }
+
+  .topbar__social {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1.05rem;
+  }
+}

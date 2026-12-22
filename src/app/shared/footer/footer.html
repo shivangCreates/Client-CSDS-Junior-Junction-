@@ -1,0 +1,80 @@
+@if (config(); as site) {
+  <footer class="site-footer">
+    <svg class="site-footer__wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,48 C160,82 240,14 400,40 C570,68 650,75 820,38 C1000,0 1100,12 1230,37 C1320,55 1380,50 1440,32 L1440,80 L0,80 Z"></path>
+    </svg>
+    <div class="site-footer__inner">
+      <div class="site-footer__columns">
+        <section class="site-footer__column site-footer__about" aria-labelledby="footer-about-title">
+          <a class="site-footer__brand" routerLink="/" [attr.aria-label]="site.schoolName + ' home'">
+            <img src="/assets/logo-transparent.png" [alt]="site.schoolName + ' logo'" width="1152" height="768">
+            <span>
+              <strong>{{ site.schoolName }}</strong>
+              <span>{{ site.tagline }}</span>
+            </span>
+          </a>
+          <h2 id="footer-about-title" class="site-footer__heading">Growing happy little learners</h2>
+          <p>A warm, caring place for children to explore, make friends, and take their first steps in learning.</p>
+          <div class="site-footer__socials" aria-label="Social media">
+            @if (site.socialLinks.facebook) {
+              <a [href]="site.socialLinks.facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            }
+            @if (site.socialLinks.instagram) {
+              <a [href]="site.socialLinks.instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            }
+            @if (site.socialLinks.youtube) {
+              <a [href]="site.socialLinks.youtube" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            }
+            @if (site.whatsappNumber) {
+              <a [href]="whatsappUrl" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+            }
+          </div>
+        </section>
+
+        <nav class="site-footer__column" aria-labelledby="footer-links-title">
+          <h2 id="footer-links-title" class="site-footer__heading">Quick Links</h2>
+          <ul class="site-footer__link-list">
+            @for (link of quickLinks; track link.path) {
+              <li><a [routerLink]="link.path">{{ link.label }}</a></li>
+            }
+          </ul>
+        </nav>
+
+        <section class="site-footer__column" aria-labelledby="footer-programs-title">
+          <h2 id="footer-programs-title" class="site-footer__heading">Our Programs</h2>
+          <ul class="site-footer__link-list">
+            @for (program of site.programs; track program) {
+              <li><a routerLink="/programs">{{ program }}</a></li>
+            }
+          </ul>
+          <a class="site-footer__text-link" routerLink="/events">School events <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </section>
+
+        <section class="site-footer__column site-footer__contact" aria-labelledby="footer-contact-title">
+          <h2 id="footer-contact-title" class="site-footer__heading">Come say hello</h2>
+          <ul class="site-footer__contact-list">
+            @if (site.address) {
+              <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>{{ site.address }}</span></li>
+            }
+            <li><i class="bi bi-telephone-fill" aria-hidden="true"></i><a [href]="'tel:' + site.phoneNumber">{{ site.phoneDisplay }}</a></li>
+            @if (site.email) {
+              <li><i class="bi bi-envelope-fill" aria-hidden="true"></i><a [href]="'mailto:' + site.email">{{ site.email }}</a></li>
+            }
+            <li><i class="bi bi-clock-fill" aria-hidden="true"></i><span>School: {{ site.timings.school }}<br>Daycare: {{ site.timings.daycare }}</span></li>
+          </ul>
+          @if (site.socialLinks.googleMaps) {
+            <a class="site-footer__map-link" [href]="site.socialLinks.googleMaps" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-map-fill" aria-hidden="true"></i> Find us on Google Maps
+            </a>
+          }
+          <a class="site-footer__text-link" routerLink="/contact">Contact our team <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </section>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© {{ year }} {{ site.schoolName }}. All rights reserved.</p>
+        <span>Little steps, bright futures <i class="bi bi-stars" aria-hidden="true"></i></span>
+      </div>
+    </div>
+  </footer>
+}

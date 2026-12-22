@@ -1,0 +1,21 @@
+@if (config(); as site) {
+  <div class="floating-actions" role="group" aria-label="Quick contact actions">
+    @if (site.whatsappNumber) {
+      <a class="floating-actions__button floating-actions__whatsapp" [href]="whatsappUrl" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+        <i class="bi bi-whatsapp" aria-hidden="true"></i>
+        <span class="floating-actions__label">WhatsApp</span>
+      </a>
+    }
+    @if (site.phoneNumber) {
+      <a class="floating-actions__button floating-actions__call" [href]="'tel:' + site.phoneNumber" aria-label="Call Junior Junction">
+        <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+        <span class="floating-actions__label">Call Now</span>
+      </a>
+    }
+    @if (showScrollTop()) {
+      <button class="floating-actions__button floating-actions__top" type="button" aria-label="Back to top" (click)="scrollToTop()">
+        <i class="bi bi-rocket-takeoff-fill" aria-hidden="true"></i>
+      </button>
+    }
+  </div>
+}

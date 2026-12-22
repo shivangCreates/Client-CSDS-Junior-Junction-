@@ -1,0 +1,48 @@
+@if (content(); as site) {
+  <main class="site-page facilities-page">
+    <header class="site-page__hero site-page__hero--short">
+      <div class="site-page__container site-page__hero-copy" appScrollReveal>
+        <p class="site-page__eyebrow">{{ site.facilities.eyebrow }}</p>
+        <h1>{{ site.facilities.title }}</h1>
+        <p class="site-page__lead">{{ site.facilities.intro }}</p>
+      </div>
+    </header>
+
+    <section class="site-page__section">
+      <div class="site-page__container">
+        <div class="facilities-page__grid">
+          @for (facility of site.facilities.items; track facility.title; let i = $index) {
+            <article class="facilities-page__card" appScrollReveal>
+              @if (facility.image) {
+                <div class="facilities-page__image">
+                  <img [src]="'/assets/' + facility.image" [alt]="facility.alt" loading="lazy" decoding="async">
+                  <span class="facilities-page__image-number">{{ i + 1 }}</span>
+                </div>
+              } @else {
+                <div class="facilities-page__illustration" [class]="'facilities-page__illustration facilities-page__illustration--' + facility.theme" aria-hidden="true">
+                  <i class="bi" [class]="facility.icon"></i>
+                </div>
+              }
+              <div class="facilities-page__card-copy">
+                <span class="site-page__icon" [class]="'site-page__icon site-page__icon--' + facility.theme"><i class="bi" [class]="facility.icon" aria-hidden="true"></i></span>
+                <h2>{{ facility.title }}</h2>
+                <p>{{ facility.description }}</p>
+              </div>
+            </article>
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="site-page__cta">
+      <div class="site-page__container site-page__cta-inner" appScrollReveal>
+        <div><p class="site-page__eyebrow">Take a closer look</p><h2>Come explore our spaces in person.</h2></div>
+        <a class="site-page__button site-page__button--yellow" routerLink="/contact">Arrange a visit <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+  </main>
+} @else if (loadError(); as error) {
+  <main class="site-page site-page__state" role="alert">{{ error }}</main>
+} @else {
+  <main class="site-page site-page__state" aria-busy="true"><span class="site-page__loader"></span><p>Loading our learning spaces...</p></main>
+}

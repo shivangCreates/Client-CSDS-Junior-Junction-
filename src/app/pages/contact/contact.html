@@ -1,0 +1,116 @@
+@if (content(); as site) {
+  <main class="site-page contact-page">
+    <header class="site-page__hero site-page__hero--short">
+      <div class="site-page__container site-page__hero-copy" appScrollReveal>
+        <p class="site-page__eyebrow">{{ site.contact.eyebrow }}</p>
+        <h1>{{ site.contact.title }}</h1>
+        <p class="site-page__lead">{{ site.contact.intro }}</p>
+      </div>
+    </header>
+
+    <section class="site-page__section">
+      <div class="site-page__container contact-page__layout">
+        <div class="contact-page__details" appScrollReveal>
+          <p class="site-page__eyebrow">We’re happy to help</p>
+          <h2>Let’s talk about your little one</h2>
+          <p>{{ site.contact.visitNote }}</p>
+
+          <div class="contact-page__detail-card">
+            <span class="site-page__icon"><i class="bi bi-telephone-fill" aria-hidden="true"></i></span>
+            <div><h3>Call the school</h3><a [href]="'tel:' + (config()?.phoneNumber ?? '')">{{ config()?.phoneDisplay }}</a></div>
+          </div>
+          <div class="contact-page__detail-card">
+            <span class="site-page__icon site-page__icon--green"><i class="bi bi-whatsapp" aria-hidden="true"></i></span>
+            <div><h3>WhatsApp</h3><a [href]="'https://wa.me/' + (config()?.whatsappNumber ?? '')" target="_blank" rel="noopener noreferrer">Chat with our team</a></div>
+          </div>
+          @if (config()?.email) {
+            <div class="contact-page__detail-card">
+              <span class="site-page__icon site-page__icon--orange"><i class="bi bi-envelope-fill" aria-hidden="true"></i></span>
+              <div><h3>Email</h3><a [href]="'mailto:' + config()?.email">{{ config()?.email }}</a></div>
+            </div>
+          }
+          <div class="contact-page__detail-card">
+            <span class="site-page__icon"><i class="bi bi-clock-fill" aria-hidden="true"></i></span>
+            <div><h3>School hours</h3><p>{{ config()?.timings?.school }}</p><p>Day care: {{ config()?.timings?.daycare }}</p></div>
+          </div>
+          @if (config()?.address) {
+            <div class="contact-page__detail-card">
+              <span class="site-page__icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+              <div><h3>Visit us</h3><p>{{ config()?.address }}</p></div>
+            </div>
+          } @else {
+            <p class="site-page__note">TODO: Add the verified school address and Google Maps location in site-config.json.</p>
+          }
+          <p class="site-page__note">{{ site.contact.formNote }}</p>
+          <div class="contact-page__socials" aria-label="Follow Junior Junction">
+            <p class="site-page__eyebrow">Follow along</p>
+            @if (config()?.socialLinks?.facebook) {
+              <a [href]="config()?.socialLinks?.facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook" aria-hidden="true"></i> Facebook</a>
+            }
+            @if (config()?.socialLinks?.instagram) {
+              <a [href]="config()?.socialLinks?.instagram" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a>
+            }
+            @if (config()?.socialLinks?.youtube) {
+              <a [href]="config()?.socialLinks?.youtube" target="_blank" rel="noopener noreferrer"><i class="bi bi-youtube" aria-hidden="true"></i> YouTube</a>
+            }
+          </div>
+        </div>
+
+        <div class="contact-page__form-card site-page__card" appScrollReveal>
+          <h2>Send us a message</h2>
+          <p>Prepare a WhatsApp message with your details. You can review it before sending.</p>
+          <form [formGroup]="form" (ngSubmit)="prepareWhatsAppMessage()" novalidate>
+            <div class="site-page__field">
+              <label for="contact-name">Your name <span aria-hidden="true">*</span></label>
+              <input id="contact-name" type="text" formControlName="name" autocomplete="name" required>
+              @if (form.controls.name.touched && form.controls.name.invalid) {
+                <small class="site-page__field-error">Enter your name (up to 80 characters).</small>
+              }
+            </div>
+            <div class="site-page__field">
+              <label for="contact-phone">Phone number <span aria-hidden="true">*</span></label>
+              <input id="contact-phone" type="tel" formControlName="phone" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number" required>
+              @if (form.controls.phone.touched && form.controls.phone.invalid) {
+                <small class="site-page__field-error">Enter a valid 10-digit Indian mobile number.</small>
+              }
+            </div>
+            <div class="site-page__field">
+              <label for="contact-email">Email address <span class="site-page__optional">(optional)</span></label>
+              <input id="contact-email" type="email" formControlName="email" autocomplete="email">
+              @if (form.controls.email.touched && form.controls.email.invalid) {
+                <small class="site-page__field-error">Enter a valid email address.</small>
+              }
+            </div>
+            <div class="site-page__field">
+              <label for="contact-message">How can we help? <span aria-hidden="true">*</span></label>
+              <textarea id="contact-message" formControlName="message" rows="4" maxlength="500" required></textarea>
+              @if (form.controls.message.touched && form.controls.message.invalid) {
+                <small class="site-page__field-error">Please add a message (up to 500 characters).</small>
+              }
+            </div>
+            <button class="site-page__button site-page__button--yellow" type="submit">Prepare WhatsApp message <i class="bi bi-whatsapp" aria-hidden="true"></i></button>
+          </form>
+          @if (whatsappDraft(); as draft) {
+            <div class="contact-page__handoff" role="status">
+              <p>Your message is ready. WhatsApp will open so you can review and send it.</p>
+              <a class="site-page__button site-page__button--green" [href]="draft" target="_blank" rel="noopener noreferrer">Continue to WhatsApp <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+          }
+        </div>
+      </div>
+    </section>
+
+    @if (config()?.socialLinks?.googleMaps) {
+      <section class="site-page__section site-page__section--tint">
+        <div class="site-page__container contact-page__map" appScrollReveal>
+          <div><p class="site-page__eyebrow">Find your way</p><h2>Visit Junior Junction</h2><p>Open the school location in Google Maps.</p></div>
+          <a class="site-page__button site-page__button--outline" [href]="config()?.socialLinks?.googleMaps" target="_blank" rel="noopener noreferrer">Open Google Maps <i class="bi bi-geo-alt-fill" aria-hidden="true"></i></a>
+        </div>
+      </section>
+    }
+  </main>
+} @else if (loadError(); as error) {
+  <main class="site-page site-page__state" role="alert">{{ error }}</main>
+} @else {
+  <main class="site-page site-page__state" aria-busy="true"><span class="site-page__loader"></span><p>Loading contact details...</p></main>
+}

@@ -1,0 +1,310 @@
+@if (content(); as data) {
+  <main class="home-page">
+    <section #heroScene class="home__hero" (pointerleave)="resetParallax()" aria-labelledby="home-hero-title">
+      <div class="home__hero-decor home__hero-cloud home__hero-cloud--one" aria-hidden="true"></div>
+      <div class="home__hero-decor home__hero-cloud home__hero-cloud--two" aria-hidden="true"></div>
+      <span class="home__hero-star home__hero-star--one" aria-hidden="true">✦</span>
+      <span class="home__hero-star home__hero-star--two" aria-hidden="true">✦</span>
+      <div class="home__container home__hero-grid">
+        <div class="home__hero-copy home-reveal">
+          <p class="home__eyebrow"><span aria-hidden="true">✦</span> {{ data.hero.eyebrow }}</p>
+          <h1 id="home-hero-title">{{ data.hero.headlinePrefix }} <span>{{ data.hero.headlineHighlight }}</span></h1>
+          <p class="home__hero-description">{{ data.hero.description }}</p>
+          <div class="home__hero-actions">
+            <a class="home__button home__button--yellow" routerLink="/contact">
+              Book a Visit <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <a class="home__button home__button--outline" routerLink="/programs">
+              Explore Programs <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="home__hero-note">
+            <span class="home__hero-note-icon"><i class="bi bi-heart-fill" aria-hidden="true"></i></span>
+            <span>Little steps today.<br><strong>Bright possibilities tomorrow.</strong></span>
+          </div>
+        </div>
+
+        <div class="home__hero-visual home-reveal home-reveal--right">
+          <div class="home__hero-blob" aria-hidden="true"></div>
+          <div class="home__hero-art-wrap">
+            <img class="home__hero-art" [ngSrc]="'/assets/' + data.hero.image" [alt]="data.hero.imageAlt" width="900" height="768" priority>
+            <span class="home__hero-sticker"><i class="bi bi-stars" aria-hidden="true"></i> Create · Explore · Shine</span>
+          </div>
+          <div class="home__balloon home__balloon--blue" aria-hidden="true"></div>
+          <div class="home__balloon home__balloon--yellow" aria-hidden="true"></div>
+          <div class="home__blocks" aria-hidden="true">
+            <span>A</span><span>B</span><span>C</span><span>1</span><span>2</span><span>3</span>
+          </div>
+        </div>
+      </div>
+      <app-wave-divider tone="white" />
+    </section>
+
+    <section class="home__centre-head home__section" aria-labelledby="home-centre-head-title">
+      <div class="home__container home__centre-head-layout">
+        <figure class="home__centre-head-photo home-reveal">
+          <img [src]="data.centreHead.image" alt="Monica Chaturvedi, Centre Head at CSD Sahara Junior Junction" width="768" height="768" loading="lazy" decoding="async">
+        </figure>
+        <div class="home__centre-head-copy home-reveal">
+          <p class="home__eyebrow">{{ data.centreHead.eyebrow }}</p>
+          <h2 id="home-centre-head-title">{{ data.centreHead.title }}</h2>
+          <blockquote>{{ data.centreHead.intro }}</blockquote>
+          <footer>
+            <strong>{{ data.centreHead.name }}</strong>
+            <span>{{ data.centreHead.role }}</span>
+          </footer>
+        </div>
+      </div>
+      <app-wave-divider tone="tint" />
+    </section>
+
+    <section class="home__programs home__section home__section--tint" aria-labelledby="home-programs-title">
+      <div class="home__container">
+        <header class="home__section-heading home-reveal">
+          <p class="home__eyebrow">Play, discover, grow</p>
+          <h2 id="home-programs-title">A little something for <span>every big dream</span></h2>
+          <p>Thoughtful early-years programs that meet children where they are and help them take their next little step.</p>
+        </header>
+        <div class="home__program-grid">
+          @for (program of data.programs; track program.name) {
+            <article [class]="'home__program-card home__program-card--' + program.theme + ' home-reveal'">
+              <div class="home__program-art">
+                <img
+                  [src]="program.image"
+                  [alt]="program.imageAlt"
+                  [class]="'home__program-art-image home__program-art-image--' + program.imageFit"
+                  width="480"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="home__program-age">{{ program.age }}</p>
+              <h3>{{ program.name }}</h3>
+              <p class="home__program-description">{{ program.description }}</p>
+              <a class="home__text-link" routerLink="/programs" [attr.aria-label]="'Explore ' + program.name">
+                Explore program <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          }
+        </div>
+      </div>
+      <app-wave-divider tone="white" />
+    </section>
+
+    <section class="home__features home__section" aria-labelledby="home-features-title">
+      <div class="home__container home__features-layout">
+        <figure class="home__features-photo home-reveal">
+          <img
+            src="/assets/family-mother-father-daughter.jpg"
+            alt="An Indian mother and father share a happy outdoor moment with their young daughter."
+            width="1200"
+            height="900"
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>
+            <span><i class="bi bi-heart-fill" aria-hidden="true"></i> A caring start, together</span>
+            <a href="https://www.pexels.com/photo/charming-outdoor-family-photoshoot-with-child-36045989/" target="_blank" rel="noopener noreferrer">Photo by The Amrit Dev / Pexels</a>
+          </figcaption>
+        </figure>
+        <div class="home__features-content">
+          <div class="home__features-intro home-reveal">
+            <p class="home__eyebrow">Care you can feel</p>
+            <h2 id="home-features-title">Why parents <span>choose us</span></h2>
+            <p>Every child deserves to feel safe, supported and excited to discover something new.</p>
+            <a class="home__text-link" routerLink="/why-us">Discover our approach <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="home__feature-grid">
+            @for (feature of data.features; track feature.title) {
+              <article class="home__feature home-reveal">
+                <span class="home__feature-icon"><i class="bi" [class]="feature.icon" aria-hidden="true"></i></span>
+                <div>
+                  <h3>{{ feature.title }}</h3>
+                  <p>{{ feature.description }}</p>
+                </div>
+              </article>
+            }
+          </div>
+        </div>
+      </div>
+      <app-wave-divider tone="cream" />
+    </section>
+
+    <section class="home__day home__section home__section--cream" aria-labelledby="home-day-title">
+      <div class="home__container">
+        <header class="home__section-heading home-reveal">
+          <p class="home__eyebrow">Little moments make big memories</p>
+          <h2 id="home-day-title">A day at <span>Junior Junction</span></h2>
+          <p>Each day brings a comforting rhythm, cheerful discoveries and plenty of room to be a child.</p>
+        </header>
+        <ol class="home__timeline home-reveal">
+          @for (moment of data.timeline; track moment.time; let i = $index) {
+            <li class="home__timeline-item home-reveal" [class.home__timeline-item--alternate]="i % 2 !== 0">
+              <span class="home__timeline-marker"><i class="bi" [class]="moment.icon" aria-hidden="true"></i></span>
+              <article class="home__timeline-card">
+                <time>{{ moment.time }}</time>
+                <h3>{{ moment.title }}</h3>
+                <p>{{ moment.description }}</p>
+              </article>
+            </li>
+          }
+        </ol>
+      </div>
+      <app-wave-divider tone="white" />
+    </section>
+
+    <section class="home__gallery home__section" aria-labelledby="home-gallery-title">
+      <div class="home__container">
+        <header class="home__section-heading home-reveal">
+          <p class="home__eyebrow">A peek into our happy place</p>
+          <h2 id="home-gallery-title">Little moments, <span>big smiles</span></h2>
+          <p>Take a peek at the spaces and activities that make our days special.</p>
+        </header>
+        <div class="home__gallery-grid">
+          @for (item of data.gallery; track item.image; let i = $index) {
+            <a [class]="'home__gallery-item home__gallery-item--' + i + ' home-reveal'" routerLink="/gallery" [attr.aria-label]="'See more photos: ' + item.label">
+              <img [src]="'/assets/' + item.image" [alt]="item.alt" [width]="item.width" [height]="item.height" loading="lazy" decoding="async">
+              <span class="home__gallery-label">{{ item.label }} <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
+            </a>
+          }
+        </div>
+        <div class="home__center-action home-reveal">
+          <a class="home__button home__button--outline" routerLink="/gallery">Visit the gallery <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <app-wave-divider tone="tint" />
+    </section>
+
+    <section class="home__testimonials home__section home__section--tint" aria-labelledby="home-testimonials-title">
+      <div class="home__container">
+        <header class="home__section-heading home-reveal">
+          <p class="home__eyebrow">Growing together</p>
+          <h2 id="home-testimonials-title">Kind words from our <span>school family</span></h2>
+        </header>
+        <!-- TODO: Replace draft testimonials with parent-approved quotes before publishing. -->
+        <div class="home__testimonial-frame home-reveal">
+          <div #testimonialSwiper class="swiper home__testimonial-swiper" role="region" aria-label="Parent testimonials" aria-roledescription="carousel">
+            <div class="swiper-wrapper">
+              @for (testimonial of data.testimonials; track testimonial.name) {
+                <div class="swiper-slide">
+                  <article class="home__testimonial-card">
+                    <div class="home__testimonial-stars" aria-label="Five stars">★★★★★</div>
+                    <blockquote>“{{ testimonial.quote }}”</blockquote>
+                    <div class="home__testimonial-person">
+                      <span class="home__testimonial-avatar" aria-hidden="true">{{ testimonial.initials }}</span>
+                      <span><strong>{{ testimonial.name }}</strong><small>{{ testimonial.relation }}</small></span>
+                    </div>
+                  </article>
+                </div>
+              }
+            </div>
+          </div>
+          <button #testimonialPrev class="home__carousel-arrow home__carousel-arrow--prev" type="button" aria-label="Previous testimonial">
+            <i class="bi bi-arrow-left" aria-hidden="true"></i>
+          </button>
+          <button #testimonialNext class="home__carousel-arrow home__carousel-arrow--next" type="button" aria-label="Next testimonial">
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </button>
+          <div #testimonialPagination class="home__pagination" aria-label="Choose a testimonial"></div>
+        </div>
+      </div>
+      <app-wave-divider tone="white" />
+    </section>
+
+    <section class="home__events home__section" aria-labelledby="home-events-title">
+      <div class="home__container">
+        <header class="home__section-heading home-reveal">
+          <p class="home__eyebrow">Mark your calendar</p>
+          <h2 id="home-events-title">Good things are <span>coming up</span></h2>
+          <p>We love making room for the little celebrations children remember.</p>
+        </header>
+        <div class="home__event-grid">
+          <!-- TODO: Replace example event dates and details with the school's confirmed calendar. -->
+          @for (event of data.events; track event.title) {
+            <article class="home__event-card home-reveal">
+              <div class="home__event-date"><strong>{{ event.date }}</strong><span>{{ event.month }}</span></div>
+              <div class="home__event-content">
+                <span class="home__event-icon"><i class="bi" [class]="event.icon" aria-hidden="true"></i></span>
+                <h3>{{ event.title }}</h3>
+                <p>{{ event.description }}</p>
+              </div>
+            </article>
+          }
+        </div>
+        <div class="home__center-action home-reveal">
+          <a class="home__text-link" routerLink="/events">See all events <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <app-wave-divider tone="tint" />
+    </section>
+
+    <section class="home__faq home__section home__section--tint" aria-labelledby="home-faq-title">
+      <div class="home__container home__faq-layout">
+        <div class="home__faq-intro home-reveal">
+          <p class="home__eyebrow">A few helpful answers</p>
+          <h2 id="home-faq-title">Curious? <span>We’re here to help.</span></h2>
+          <p>Have another question? Our friendly team would be happy to help you plan a visit.</p>
+          <a class="home__button home__button--yellow" routerLink="/contact">Talk to our team <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="home__faq-list">
+          @for (faq of data.faqs; track faq.question; let i = $index) {
+            <article class="home__faq-item home-reveal" [class.home__faq-item--open]="openFaqIndex() === i">
+              <h3>
+                <button
+                  type="button"
+                  [id]="'home-faq-trigger-' + i"
+                  [attr.aria-expanded]="openFaqIndex() === i"
+                  [attr.aria-controls]="'home-faq-panel-' + i"
+                  (click)="toggleFaq(i)"
+                >
+                  {{ faq.question }}
+                  <i class="bi bi-plus-lg" aria-hidden="true"></i>
+                </button>
+              </h3>
+              @if (openFaqIndex() === i) {
+                <div class="home__faq-answer" [id]="'home-faq-panel-' + i" role="region" [attr.aria-labelledby]="'home-faq-trigger-' + i">
+                  <p>{{ faq.answer }}</p>
+                </div>
+              }
+            </article>
+          }
+        </div>
+      </div>
+      <app-wave-divider tone="white" />
+    </section>
+
+    <section class="home__final-cta home__section" aria-labelledby="home-cta-title">
+      <div class="home__container">
+        <div class="home__cta-card home-reveal">
+          <div class="home__confetti" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <span class="home__cta-sparkle home__cta-sparkle--one" aria-hidden="true">✦</span>
+          <span class="home__cta-sparkle home__cta-sparkle--two" aria-hidden="true">✿</span>
+          <p class="home__eyebrow">Their bright beginning starts here</p>
+          <h2 id="home-cta-title">{{ data.finalCta.title }}</h2>
+          <p class="home__cta-description">{{ data.finalCta.description }}</p>
+          <a class="home__button home__button--yellow" routerLink="/contact">
+            {{ data.finalCta.buttonLabel }} <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+} @else if (loadError(); as error) {
+  <main class="home-page home__loading" role="alert">
+    <div class="home__loading-card">
+      <i class="bi bi-exclamation-circle-fill" aria-hidden="true"></i>
+      <p>{{ error }}</p>
+    </div>
+  </main>
+} @else {
+  <main class="home-page home__loading" aria-busy="true">
+    <div class="home__loading-card">
+      <span class="home__loading-ball" aria-hidden="true"></span>
+      <p>Getting our happy place ready...</p>
+    </div>
+  </main>
+}

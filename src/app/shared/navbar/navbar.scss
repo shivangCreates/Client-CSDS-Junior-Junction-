@@ -1,0 +1,269 @@
+:host {
+  position: sticky;
+  z-index: 1000;
+  top: 0;
+  display: block;
+}
+
+.navbar {
+  position: relative;
+  border-radius: 0 0 1.5rem 1.5rem;
+  background: var(--color-white);
+  box-shadow: 0 0.3rem 1.25rem rgb(20 51 107 / 7%);
+  transition: box-shadow 200ms ease;
+}
+
+.navbar--scrolled {
+  box-shadow: 0 0.55rem 1.5rem rgb(20 51 107 / 14%);
+
+  .navbar__inner {
+    min-height: 4.2rem;
+  }
+}
+
+.navbar__inner {
+  display: flex;
+  width: min(100% - 2rem, var(--content-width));
+  min-height: 5.2rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 auto;
+  transition: min-height 200ms ease;
+}
+
+.navbar__brand {
+  display: inline-flex;
+  min-width: max-content;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-navy);
+  text-decoration: none;
+}
+
+.navbar__logo-card {
+  display: grid;
+  width: 4.9rem;
+  height: 4.1rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, #fff 35%, #f0f6ff);
+  box-shadow: var(--shadow-card);
+}
+
+.navbar__logo {
+  width: 4.4rem;
+  height: 3.45rem;
+  object-fit: contain;
+}
+
+.navbar__brand-copy {
+  display: grid;
+  line-height: 1.15;
+}
+
+.navbar__school-name {
+  max-width: 12rem;
+  font-family: var(--font-heading);
+  font-size: 1.12rem;
+  font-weight: 800;
+}
+
+.navbar__tagline {
+  margin-top: 0.2rem;
+  color: var(--color-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.navbar__navigation {
+  margin-left: auto;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.55rem, 1.1vw, 1rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar__link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  color: var(--color-text);
+  font-size: 0.86rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 160ms ease;
+
+  &:hover,
+  &--active {
+    color: var(--color-blue);
+  }
+}
+
+.navbar__cta {
+  display: inline-flex;
+  min-height: 2.8rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1.25rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  color: var(--color-navy);
+  background: var(--color-yellow);
+  box-shadow: 0 4px 0 #d9a400;
+  font-weight: 900;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #d9a400;
+  }
+
+  &:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #d9a400;
+  }
+}
+
+.navbar__toggle,
+.navbar__mobile-cta {
+  display: none;
+}
+
+@media (max-width: 1160px) {
+  .navbar__school-name {
+    max-width: 10rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 940px) {
+  .navbar__inner {
+    min-height: 4.7rem;
+  }
+
+  .navbar__desktop-cta {
+    display: none;
+  }
+
+  .navbar__toggle {
+    display: grid;
+    width: 2.8rem;
+    height: 2.8rem;
+    align-content: center;
+    justify-items: center;
+    gap: 0.32rem;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-background);
+    cursor: pointer;
+
+    span {
+      width: 1.25rem;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--color-navy);
+      transition: transform 180ms ease, opacity 180ms ease;
+    }
+  }
+
+  .navbar__toggle--open {
+    span:first-child {
+      transform: translateY(0.44rem) rotate(45deg);
+    }
+
+    span:nth-child(2) {
+      opacity: 0;
+    }
+
+    span:last-child {
+      transform: translateY(-0.44rem) rotate(-45deg);
+    }
+  }
+
+  .navbar__navigation {
+    position: absolute;
+    top: calc(100% - 0.1rem);
+    right: 0;
+    left: 0;
+    max-height: 0;
+    overflow: hidden;
+    border-radius: 0 0 1.5rem 1.5rem;
+    background: var(--color-white);
+    box-shadow: 0 1.2rem 1.5rem rgb(20 51 107 / 12%);
+    opacity: 0;
+    pointer-events: none;
+    transition: max-height 260ms ease, opacity 180ms ease;
+  }
+
+  .navbar__navigation--open {
+    max-height: calc(100dvh - 5rem);
+    overflow-y: auto;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .navbar__links {
+    display: grid;
+    gap: 0;
+    padding: 0.5rem 1.5rem 1.25rem;
+  }
+
+  .navbar__link-item {
+    opacity: 0;
+    transform: translateY(-0.4rem);
+  }
+
+  .navbar__navigation--open .navbar__link-item {
+    animation: menu-item-enter 220ms ease forwards;
+
+    &:nth-child(1) { animation-delay: 20ms; }
+    &:nth-child(2) { animation-delay: 40ms; }
+    &:nth-child(3) { animation-delay: 60ms; }
+    &:nth-child(4) { animation-delay: 80ms; }
+    &:nth-child(5) { animation-delay: 100ms; }
+    &:nth-child(6) { animation-delay: 120ms; }
+    &:nth-child(7) { animation-delay: 140ms; }
+    &:nth-child(8) { animation-delay: 160ms; }
+    &:nth-child(9) { animation-delay: 180ms; }
+  }
+
+  .navbar__link {
+    width: 100%;
+    min-height: 2.9rem;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.95rem;
+  }
+
+  .navbar__mobile-cta {
+    display: block;
+    padding-top: 1rem;
+  }
+
+  .navbar__mobile-cta .navbar__cta {
+    width: 100%;
+  }
+}
+
+@keyframes menu-item-enter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar__navigation--open .navbar__link-item {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

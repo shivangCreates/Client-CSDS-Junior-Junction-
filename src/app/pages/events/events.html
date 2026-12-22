@@ -1,0 +1,44 @@
+@if (content(); as site) {
+  <main class="site-page events-page">
+    <header class="site-page__hero site-page__hero--short">
+      <div class="site-page__container site-page__hero-copy" appScrollReveal>
+        <p class="site-page__eyebrow">{{ site.events.eyebrow }}</p>
+        <h1>{{ site.events.title }}</h1>
+        <p class="site-page__lead">{{ site.events.intro }}</p>
+      </div>
+    </header>
+
+    <section class="site-page__section">
+      <div class="site-page__container">
+        <div class="events-page__tabs" role="tablist" aria-label="Choose event list">
+          <button type="button" role="tab" [attr.aria-selected]="selectedTab() === 'upcoming'" [class.events-page__tab--active]="selectedTab() === 'upcoming'" (click)="selectTab('upcoming')">Upcoming</button>
+          <button type="button" role="tab" [attr.aria-selected]="selectedTab() === 'past'" [class.events-page__tab--active]="selectedTab() === 'past'" (click)="selectTab('past')">Past events</button>
+        </div>
+
+        <div class="events-page__grid">
+          @for (event of visibleEvents(); track event.title) {
+            <article class="events-page__card site-page__card" appScrollReveal>
+              <div class="events-page__date">
+                <i class="bi" [class]="event.icon" aria-hidden="true"></i>
+                <time [attr.datetime]="event.date">{{ event.date | date: 'd' }}<span>{{ event.date | date: 'MMM y' }}</span></time>
+              </div>
+              <div>
+                <p class="site-page__eyebrow">{{ event.category }}</p>
+                <h2>{{ event.title }}</h2>
+                <p>{{ event.description }}</p>
+              </div>
+            </article>
+          }
+        </div>
+        @if (visibleEvents().length === 0) {
+          <p class="site-page__empty">No {{ selectedTab() }} events are listed right now. Please check back soon.</p>
+        }
+        <p class="site-page__note">TODO: Confirm event dates and details with the school calendar before publishing.</p>
+      </div>
+    </section>
+  </main>
+} @else if (loadError(); as error) {
+  <main class="site-page site-page__state" role="alert">{{ error }}</main>
+} @else {
+  <main class="site-page site-page__state" aria-busy="true"><span class="site-page__loader"></span><p>Loading school events...</p></main>
+}

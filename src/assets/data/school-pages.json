@@ -1,0 +1,409 @@
+{
+  "_todo": "TODO: Confirm and replace draft copy, ages, staff roles, event calendar, facility claims, documents and gallery selections with school-approved information before launch.",
+  "about": {
+    "eyebrow": "A little about us",
+    "title": "Small beginnings. A whole world of possibility.",
+    "intro": "At CSDS Junior Junction, childhood is a time to feel safe, follow curiosity and discover what those little hands and big ideas can do.",
+    "storyTitle": "A joyful place to belong",
+    "story": [
+      "The early years are full of firsts: a new friend, a favourite story, the first time a puzzle piece fits. Junior Junction is designed to make space for all of them.",
+      "Our days combine caring guidance with play, movement, conversation and creative exploration. We encourage children to try at their own pace and celebrate progress along the way.",
+      "Families are an important part of the journey. We value warm communication and a partnership that helps each child feel known at school and at home."
+    ],
+    "vision": "To nurture curious, confident and kind young learners who feel ready to explore the world around them.",
+    "mission": "To offer a caring early-years environment where purposeful play, supportive relationships and joyful discovery help every child grow.",
+    "message": {
+      "label": "A Message from Our Centre Head",
+      "quote": "With over 18 years of experience working with young children, I believe every child deserves a safe, joyful and nurturing environment in which to learn, explore and grow. At CSD Sahara, Sector C, Aliganj, we are committed to holistic child development through play-based learning, creativity, confidence-building and essential life skills. Together with parents, we strive to make every child's learning journey meaningful, happy and full of possibilities.",
+      "name": "Monica Chaturvedi",
+      "role": "CSD Sahara Junior Junction"
+    },
+    "philosophy": [
+      {
+        "title": "Play with purpose",
+        "description": "Open-ended play gives children a natural way to investigate, imagine and practise new skills.",
+        "icon": "bi-puzzle-fill",
+        "image": "/assets/philosophy-play.jpg",
+        "alt": "A young child exploring shapes and pictures through a hands-on learning activity"
+      },
+      {
+        "title": "Every child is unique",
+        "description": "We make room for different interests, personalities and paces of learning.",
+        "icon": "bi-person-heart",
+        "image": "/assets/philosophy-unique.jpg",
+        "alt": "Two unique young girls smiling together and showing their individual personalities"
+      },
+      {
+        "title": "Care comes first",
+        "description": "Warm relationships and predictable routines help children feel secure enough to explore.",
+        "icon": "bi-heart-fill",
+        "image": "/assets/philosophy-care.jpg",
+        "alt": "A child calmly completing a pattern activity in the classroom"
+      },
+      {
+        "title": "Families are partners",
+        "description": "Open conversations between home and school support a happier, more connected experience.",
+        "icon": "bi-chat-heart-fill",
+        "image": "/assets/family-mother-father-daughter.jpg",
+        "alt": "A mother and father spending happy time together with their young daughter"
+      }
+    ],
+    "affiliation": {
+      "title": "Part of the CSDS family",
+      "description": "CSDS Junior Junction is the early-years centre for little learners, sharing the CSDS name and a commitment to a thoughtful start in education."
+    }
+  },
+  "programs": {
+    "eyebrow": "Learning through every little stage",
+    "title": "A program for every growing mind",
+    "intro": "Children learn in different ways and at their own pace. Explore our early-years groups and the playful experiences each one can bring.",
+    "items": [
+      {
+        "id": "playgroup",
+        "name": "Playgroup",
+        "age": "2–3 years",
+        "schedule": "school",
+        "intro": "A gentle introduction to being part of a group, with caring routines and plenty of time to explore.",
+        "highlights": ["Comfortable transitions and friendly routines", "Early communication through songs and stories", "Sensory play and movement"],
+        "activities": ["Action songs", "Play dough and texture trays", "Picture books and pretend play"],
+        "icon": "bi-balloon-heart-fill",
+        "theme": "yellow"
+      },
+      {
+        "id": "nursery",
+        "name": "Nursery",
+        "age": "3–4 years",
+        "schedule": "school",
+        "intro": "A lively year of friendship, language and discovery that builds confidence through hands-on play.",
+        "highlights": ["Listening, speaking and early vocabulary", "Sorting, matching and number awareness", "Creative expression and social play"],
+        "activities": ["Story circles", "Colour and shape hunts", "Music, movement and art"],
+        "icon": "bi-puzzle-fill",
+        "theme": "green"
+      },
+      {
+        "id": "junior-kg",
+        "name": "Junior KG",
+        "age": "4–5 years",
+        "schedule": "school",
+        "intro": "A playful step toward independence, where questions, projects and practice help new skills take root.",
+        "highlights": ["Early literacy and number concepts", "Fine-motor control and creative thinking", "Turn-taking, teamwork and self-expression"],
+        "activities": ["Building and pattern play", "Drawing and craft projects", "Group games and storytelling"],
+        "icon": "bi-brush-fill",
+        "theme": "orange"
+      },
+      {
+        "id": "senior-kg",
+        "name": "Senior KG",
+        "age": "5–6 years",
+        "schedule": "school",
+        "intro": "A confident foundation for the next school chapter, supported by purposeful play and growing independence.",
+        "highlights": ["School-readiness routines and self-help skills", "Foundational reading, writing and numeracy", "Curiosity, collaboration and problem solving"],
+        "activities": ["Discovery projects", "Early writing and number games", "Show-and-tell and team challenges"],
+        "icon": "bi-rocket-takeoff-fill",
+        "theme": "blue"
+      },
+      {
+        "id": "day-care",
+        "name": "Day Care",
+        "age": "Ages 2–6",
+        "schedule": "daycare",
+        "intro": "A comfortable, caring place for children to play, recharge and feel at home through a longer day.",
+        "highlights": ["A welcoming, supervised daily routine", "Time for play, meals and rest", "Warm communication with families"],
+        "activities": ["Indoor play and creative choices", "Quiet stories and rest time", "Gentle group activities"],
+        "icon": "bi-house-heart-fill",
+        "theme": "pink"
+      }
+    ],
+    "skills": [
+      {
+        "title": "Motor skills",
+        "description": "Movement, building and creative play strengthen coordination and control.",
+        "icon": "bi-hand-index-thumb-fill"
+      },
+      {
+        "title": "Language",
+        "description": "Songs, stories and conversation help children express ideas and listen to others.",
+        "icon": "bi-chat-left-text-fill"
+      },
+      {
+        "title": "Creative thinking",
+        "description": "Art, music and imaginative play invite children to try possibilities and make things their own.",
+        "icon": "bi-palette-fill"
+      },
+      {
+        "title": "Social confidence",
+        "description": "Shared play helps children practise friendship, patience and taking turns.",
+        "icon": "bi-people-fill"
+      }
+    ]
+  },
+  "facilities": {
+    "eyebrow": "Made for little learners",
+    "title": "A thoughtful place to grow",
+    "intro": "A welcoming environment is made from many little details. Explore the spaces and care practices that support children's everyday learning.",
+    "items": [
+      {
+        "title": "Smart classrooms",
+        "description": "TODO: Confirm classroom technology and equipment; describe the learning tools currently available.",
+        "icon": "bi-easel2-fill",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.35 AM.jpeg",
+        "alt": "A colourful indoor play and activity room.",
+        "theme": "blue"
+      },
+      {
+        "title": "Room to play",
+        "description": "Playful resources invite children to move, imagine, build and learn together.",
+        "icon": "bi-balloon-fill",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.30 AM.jpeg",
+        "alt": "A child explores a hands-on activity with colourful shapes.",
+        "theme": "yellow"
+      },
+      {
+        "title": "Creative activity time",
+        "description": "Art, music and sensory activities give little learners different ways to express ideas.",
+        "icon": "bi-palette-fill",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.29 AM (1).jpeg",
+        "alt": "A child makes a colourful paper activity at a table.",
+        "theme": "orange"
+      },
+      {
+        "title": "Cozy rest space",
+        "description": "Day care includes a calm, comfortable setting for a quiet break in the day.",
+        "icon": "bi-moon-stars-fill",
+        "image": "WhatsApp Image 2026-12-12 at 11.52.38 AM.jpeg",
+        "alt": "A comfortable room with child-sized beds and a colourful rug.",
+        "theme": "pink"
+      },
+      {
+        "title": "A caring team",
+        "description": "Warm educators guide routines and help children feel supported as they explore.",
+        "icon": "bi-person-hearts",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.33 AM (1).jpeg",
+        "alt": "School staff and children share a celebration outdoors.",
+        "theme": "green"
+      },
+      {
+        "title": "Safety-minded routines",
+        "description": "Attentive supervision, clear routines and caring guidance support children throughout the school day.",
+        "icon": "bi-shield-check",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.33 AM (1).jpeg",
+        "alt": "Indian school staff and children together during a supervised Junior Junction activity.",
+        "theme": "blue"
+      },
+      {
+        "title": "CCTV safety",
+        "description": "Security-camera coverage forms part of a watchful, responsible approach to campus safety.",
+        "icon": "bi-camera-video-fill",
+        "image": "facility-cctv.jpg",
+        "alt": "A wall lined with modern CCTV security cameras.",
+        "theme": "blue"
+      },
+      {
+        "title": "Little learners' library",
+        "description": "Colourful books and quiet reading moments help little learners grow language and imagination.",
+        "icon": "bi-book-half",
+        "image": "facility-library.jpg",
+        "alt": "A bright children's library shelf filled with colourful picture books.",
+        "theme": "yellow"
+      },
+      {
+        "title": "School transport",
+        "description": "Safe, organised travel helps little learners begin and finish the school day comfortably.",
+        "icon": "bi-bus-front-fill",
+        "image": "facility-school-transport.jpg",
+        "alt": "A yellow school bus travelling safely along a road.",
+        "theme": "orange"
+      },
+      {
+        "title": "Clean, healthy habits",
+        "description": "Gentle handwashing routines help children practise clean, healthy habits every day.",
+        "icon": "bi-droplet-half",
+        "image": "facility-hygiene.jpg",
+        "alt": "A young child washing and rinsing their hands.",
+        "theme": "green"
+      },
+      {
+        "title": "Family updates",
+        "description": "Warm, regular communication keeps families close to classroom moments and everyday milestones.",
+        "icon": "bi-chat-heart-fill",
+        "image": "family-mother-father-daughter.jpg",
+        "alt": "An Indian mother and father enjoying a happy moment with their young daughter.",
+        "theme": "orange"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Little moments, big smiles",
+    "title": "A peek into our happy days",
+    "intro": "Browse classroom moments, campus spaces and celebrations shared by the Junior Junction community.",
+    "categories": ["All", "Classroom", "Events", "Celebrations", "Annual Day"],
+    "items": [
+      {
+        "id": "art-time",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.29 AM (1).jpeg",
+        "alt": "A child works carefully on a colourful classroom art activity.",
+        "caption": "Little hands at work",
+        "category": "Classroom"
+      },
+      {
+        "id": "shape-play",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.30 AM.jpeg",
+        "alt": "A learner explores shapes and colours through play.",
+        "caption": "Learning through play",
+        "category": "Classroom"
+      },
+      {
+        "id": "colouring",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.28 AM.jpeg",
+        "alt": "A child enjoys colouring at a classroom table.",
+        "caption": "A little creativity",
+        "category": "Classroom"
+      },
+      {
+        "id": "play-space",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.35 AM.jpeg",
+        "alt": "A roomy indoor play area with toys and a small slide.",
+        "caption": "Room to play",
+        "category": "Classroom"
+      },
+      {
+        "id": "day-care-rest",
+        "image": "WhatsApp Image 2026-12-12 at 11.52.38 AM.jpeg",
+        "alt": "A bright day-care rest space with child-sized beds.",
+        "caption": "A calm place to recharge",
+        "category": "Classroom"
+      },
+      {
+        "id": "costume-day",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.33 AM.jpeg",
+        "alt": "A child takes part in a colourful school celebration.",
+        "caption": "A day to celebrate",
+        "category": "Celebrations"
+      },
+      {
+        "id": "school-gathering",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.33 AM (1).jpeg",
+        "alt": "Children, educators and families gather for a school event.",
+        "caption": "Together at school",
+        "category": "Events"
+      },
+      {
+        "id": "storybook-costume",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.34 AM.jpeg",
+        "alt": "A child poses in a colourful costume during a classroom celebration.",
+        "caption": "Storybook moments",
+        "category": "Annual Day"
+      },
+      {
+        "id": "classroom-build",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.32 AM.jpeg",
+        "alt": "Colourful toys and shape activities arranged for curious learners.",
+        "caption": "Ready to discover",
+        "category": "Classroom"
+      },
+      {
+        "id": "daycare-room",
+        "image": "WhatsApp Image 2026-12-12 at 11.52.39 AM.jpeg",
+        "alt": "A welcoming room prepared for children in day care.",
+        "caption": "Day care comforts",
+        "category": "Classroom"
+      },
+      {
+        "id": "annual-celebration",
+        "image": "WhatsApp Image 2026-12-12 at 11.52.40 AM.jpeg",
+        "alt": "Young learners share a special school-day moment.",
+        "caption": "A special day together",
+        "category": "Annual Day"
+      },
+      {
+        "id": "play-learning",
+        "image": "WhatsApp Image 2026-12-12 at 11.50.29 AM.jpeg",
+        "alt": "A child practises drawing and colouring during a learning activity.",
+        "caption": "Practise, explore, enjoy",
+        "category": "Classroom"
+      }
+    ]
+  },
+  "events": {
+    "eyebrow": "What's happening",
+    "title": "Little moments to look forward to",
+    "intro": "School events offer another way to share stories, celebrate effort and make happy memories together.",
+    "items": [
+      {
+        "date": "2027-01-12",
+        "status": "upcoming",
+        "title": "Little Steps Sports Day",
+        "description": "A playful morning of movement, friendly challenges and cheering for every little effort.",
+        "category": "School event",
+        "icon": "bi-trophy-fill"
+      },
+      {
+        "date": "2027-02-14",
+        "status": "upcoming",
+        "title": "Family Story Morning",
+        "description": "Bring a favourite story and join us for a warm morning of reading and imagination.",
+        "category": "Family gathering",
+        "icon": "bi-book-half"
+      },
+      {
+        "date": "2026-11-14",
+        "status": "past",
+        "title": "Children's Day",
+        "description": "A cheerful day dedicated to our young learners and all the ways they make us smile.",
+        "category": "Celebration",
+        "icon": "bi-balloon-heart-fill"
+      },
+      {
+        "date": "2026-10-24",
+        "status": "past",
+        "title": "Little Learners' Celebration",
+        "description": "Children shared songs, costumes and classroom creations with their school family.",
+        "category": "School celebration",
+        "icon": "bi-stars"
+      }
+    ]
+  },
+  "admissions": {
+    "eyebrow": "A happy start begins with a hello",
+    "title": "Join the Junior Junction family",
+    "intro": "The first step is a conversation. Tell us a little about your child and our team will help you explore the next steps.",
+    "steps": [
+      {
+        "title": "Say hello",
+        "description": "Send an enquiry or call to share what you are looking for.",
+        "icon": "bi-chat-heart-fill"
+      },
+      {
+        "title": "Come visit",
+        "description": "Meet the team, see the learning spaces and ask all your questions.",
+        "icon": "bi-geo-alt-fill"
+      },
+      {
+        "title": "Complete registration",
+        "description": "Our team will guide you through the current forms and required details.",
+        "icon": "bi-pencil-square"
+      },
+      {
+        "title": "Welcome aboard",
+        "description": "We will help your family prepare for a comfortable first day.",
+        "icon": "bi-balloon-heart-fill"
+      }
+    ],
+    "feeNote": "Fee details and payment schedules are shared directly by the school team during your visit or enquiry.",
+    "documents": [
+      "Child's birth certificate",
+      "Recent passport-size photographs",
+      "Parent or guardian contact details",
+      "Any health or care information the school should know"
+    ],
+    "ageNote": "Program age groups are a guide. Please speak with our team about your child's date of birth and the best group to consider.",
+    "privacyNote": "This form is a demo and does not store or send your information. Connect it to an approved, secure admissions service before collecting real enquiries."
+  },
+  "contact": {
+    "eyebrow": "Come say hello",
+    "title": "We would love to meet your family",
+    "intro": "Ask a question, talk about programs or arrange a visit. Our team is happy to help you plan a first hello.",
+    "visitNote": "Address and map details will appear here once the school's full location is added to the site configuration.",
+    "formNote": "Send your message to the school through WhatsApp after reviewing the details."
+  }
+}

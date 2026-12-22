@@ -1,0 +1,103 @@
+:host {
+  display: contents;
+}
+
+.floating-actions {
+  position: fixed;
+  z-index: 900;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: grid;
+  justify-items: end;
+  gap: 0.7rem;
+}
+
+.floating-actions__button {
+  display: inline-flex;
+  min-width: 3.35rem;
+  min-height: 3.35rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.8rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  color: var(--color-white);
+  box-shadow: 0 0.45rem 1.2rem rgb(20 51 107 / 22%);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.65rem 1.5rem rgb(20 51 107 / 28%);
+  }
+
+  i {
+    font-size: 1.25rem;
+    line-height: 1;
+  }
+}
+
+.floating-actions__whatsapp {
+  background: #168c4a;
+  animation: whatsapp-pulse 2.4s ease-in-out infinite;
+}
+
+.floating-actions__call {
+  display: none;
+  background: var(--color-blue);
+}
+
+.floating-actions__top {
+  min-width: 2.9rem;
+  min-height: 2.9rem;
+  color: var(--color-navy);
+  background: var(--color-yellow);
+
+  i {
+    font-size: 1.05rem;
+  }
+}
+
+.floating-actions__label {
+  font-size: 0.88rem;
+  font-weight: 900;
+}
+
+@keyframes whatsapp-pulse {
+  0%, 100% { box-shadow: 0 0.45rem 1.2rem rgb(20 51 107 / 22%), 0 0 0 0 rgb(22 140 74 / 28%); }
+  50% { box-shadow: 0 0.45rem 1.2rem rgb(20 51 107 / 22%), 0 0 0 0.5rem rgb(22 140 74 / 0%); }
+}
+
+@media (max-width: 760px) {
+  .floating-actions {
+    right: 0.75rem;
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    gap: 0.55rem;
+  }
+
+  .floating-actions__call {
+    position: fixed;
+    right: auto;
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    left: max(0.75rem, env(safe-area-inset-left));
+    display: inline-flex;
+  }
+
+  .floating-actions__whatsapp {
+    min-width: 3rem;
+    min-height: 3rem;
+    padding: 0.7rem;
+  }
+
+  .floating-actions__label {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-actions__whatsapp {
+    animation: none;
+  }
+}

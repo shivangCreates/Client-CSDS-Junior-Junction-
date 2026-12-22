@@ -1,0 +1,116 @@
+@if (content(); as site) {
+  <main class="site-page about-page">
+    <header class="site-page__hero">
+      <div class="site-page__container site-page__hero-grid">
+        <div appScrollReveal>
+          <p class="site-page__eyebrow">{{ site.about.eyebrow }}</p>
+          <h1>{{ site.about.title }}</h1>
+          <p class="site-page__lead">{{ site.about.intro }}</p>
+          <a class="site-page__button site-page__button--yellow" routerLink="/contact">Come meet us <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="site-page__hero-art" appScrollReveal>
+          <img src="/assets/WhatsApp Image 2026-12-12 at 11.50.35 AM.jpeg" alt="A welcoming Junior Junction indoor play and activity room." width="1200" height="1599" loading="lazy" decoding="async">
+          <span><i class="bi bi-heart-fill" aria-hidden="true"></i> A caring place to begin</span>
+        </div>
+      </div>
+      <div class="site-page__hero-decoration" aria-hidden="true">✦</div>
+    </header>
+
+    <section class="site-page__section">
+      <div class="site-page__container about-page__story">
+        <div appScrollReveal>
+          <p class="site-page__eyebrow">Our story</p>
+          <h2>{{ site.about.storyTitle }}</h2>
+          @for (paragraph of site.about.story; track paragraph) {
+            <p class="site-page__body-copy">{{ paragraph }}</p>
+          }
+        </div>
+        <div class="about-page__story-art" appScrollReveal>
+          <span class="about-page__story-sticker"><i class="bi bi-stars" aria-hidden="true"></i> Wonder starts here</span>
+          <img src="/assets/WhatsApp Image 2026-12-12 at 11.50.30 AM.jpeg" alt="A learner builds and explores with colourful classroom materials." width="738" height="1600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="site-page__container about-page__beliefs">
+        <article class="site-page__card site-page__card--blue" appScrollReveal>
+          <span class="site-page__icon"><i class="bi bi-eye-fill" aria-hidden="true"></i></span>
+          <p class="site-page__eyebrow">Our vision</p>
+          <h2>See the possibility in every child</h2>
+          <p>{{ site.about.vision }}</p>
+        </article>
+        <article class="site-page__card site-page__card--yellow" appScrollReveal>
+          <span class="site-page__icon"><i class="bi bi-compass-fill" aria-hidden="true"></i></span>
+          <p class="site-page__eyebrow">Our mission</p>
+          <h2>Make room for a joyful start</h2>
+          <p>{{ site.about.mission }}</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="site-page__section site-page__section--tint">
+      <div class="site-page__container">
+        <div class="about-page__message" appScrollReveal>
+          <div class="about-page__message-photo">
+            <img src="/assets/centre-head-portrait.png" alt="Monica Chaturvedi, Centre Head at CSD Sahara Junior Junction" width="768" height="768" loading="lazy" decoding="async">
+          </div>
+          <div class="about-page__message-copy">
+            <p class="site-page__eyebrow">{{ site.about.message.label }}</p>
+            <div class="about-page__message-mark" aria-hidden="true">“</div>
+            <blockquote>{{ site.about.message.quote }}</blockquote>
+            <footer>
+              <p class="about-page__message-name">{{ site.about.message.name }}</p>
+              <p class="about-page__message-role">{{ site.about.message.role }}</p>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-page__section">
+      <div class="site-page__container">
+        <header class="site-page__section-heading" appScrollReveal>
+          <p class="site-page__eyebrow">What guides our days</p>
+          <h2>Our teaching philosophy</h2>
+          <p>Simple, thoughtful principles shape the way we care for and learn with children.</p>
+        </header>
+        <div class="site-page__card-grid site-page__card-grid--four">
+          @for (item of site.about.philosophy; track item.title) {
+            <article class="site-page__card site-page__card--compact" appScrollReveal>
+              <div class="about-page__philosophy-image">
+                <img [src]="item.image" [alt]="item.alt" width="480" height="320" loading="lazy" decoding="async">
+              </div>
+              <div class="about-page__philosophy-copy">
+                <span class="site-page__icon"><i class="bi" [class]="item.icon" aria-hidden="true"></i></span>
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.description }}</p>
+              </div>
+            </article>
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="site-page__section">
+      <div class="site-page__container">
+        <div class="about-page__affiliation" appScrollReveal>
+          <img src="/assets/logo-transparent.png" alt="CSDS Junior Junction logo" width="1152" height="768" loading="lazy">
+          <div>
+            <p class="site-page__eyebrow">Growing together</p>
+            <h2>{{ site.about.affiliation.title }}</h2>
+            <p>{{ site.about.affiliation.description }}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-page__cta">
+      <div class="site-page__container site-page__cta-inner" appScrollReveal>
+        <div><p class="site-page__eyebrow">Come see for yourself</p><h2>Let's make your first visit a happy one.</h2></div>
+        <a class="site-page__button site-page__button--yellow" routerLink="/contact">Plan a visit <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+  </main>
+} @else if (loadError(); as error) {
+  <main class="site-page site-page__state" role="alert">{{ error }}</main>
+} @else {
+  <main class="site-page site-page__state" aria-busy="true"><span class="site-page__loader"></span><p>Loading our story...</p></main>
+}

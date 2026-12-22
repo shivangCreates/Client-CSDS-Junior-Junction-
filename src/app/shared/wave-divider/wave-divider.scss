@@ -1,0 +1,27 @@
+:host {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  display: block;
+  height: 3.4rem;
+  line-height: 0;
+  pointer-events: none;
+}
+
+.wave-divider {
+  width: 100%;
+  height: 100%;
+}
+
+.wave-divider--white path {
+  fill: var(--color-white);
+}
+
+.wave-divider--tint path {
+  fill: var(--color-background);
+}
+
+.wave-divider--cream path {
+  fill: #fff8df;
+}

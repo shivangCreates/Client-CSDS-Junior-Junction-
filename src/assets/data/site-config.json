@@ -1,0 +1,20 @@
+{
+  "schoolName": "CSDS Junior Junction",
+  "tagline": "The Early Years Centre",
+  "phoneNumber": "+916306782014",
+  "phoneDisplay": "63067 82014",
+  "whatsappNumber": "916306782014",
+  "email": "",
+  "address": "",
+  "timings": {
+    "school": "9:00 AM – 12:00 PM",
+    "daycare": "9:00 AM – 7:00 PM"
+  },
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/share/1FsYu4fLWm/",
+    "instagram": "https://www.instagram.com/csdsjuniorjunction?fqnt=MTc0c2kydTdrbGs1bQ==",
+    "youtube": "",
+    "googleMaps": ""
+  },
+  "programs": ["Playgroup", "Nursery", "Junior KG", "Senior KG", "Day Care"]
+}
