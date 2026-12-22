@@ -14,9 +14,9 @@
     "mission": "To offer a caring early-years environment where purposeful play, supportive relationships and joyful discovery help every child grow.",
     "message": {
       "label": "A Message from Our Centre Head",
-      "quote": "With over 18 years of experience working with young children, I believe every child deserves a safe, joyful and nurturing environment in which to learn, explore and grow. At CSD Sahara, Sector C, Aliganj, we are committed to holistic child development through play-based learning, creativity, confidence-building and essential life skills. Together with parents, we strive to make every child's learning journey meaningful, happy and full of possibilities.",
+      "quote": "With over 18 years of experience working with young children, I believe every child deserves a safe, joyful and nurturing environment in which to learn, explore and grow. At CSDS Junior Junction in Sector C, Aliganj, we are committed to holistic child development through play-based learning, creativity, confidence-building and essential life skills. Together with parents, we strive to make every child's learning journey meaningful, happy and full of possibilities.",
       "name": "Monica Chaturvedi",
-      "role": "CSD Sahara Junior Junction"
+      "role": "CSDS Junior Junction"
     },
     "philosophy": [
       {
@@ -105,13 +105,22 @@
       {
         "id": "day-care",
         "name": "Day Care",
-        "age": "Ages 2–6",
         "schedule": "daycare",
         "intro": "A comfortable, caring place for children to play, recharge and feel at home through a longer day.",
         "highlights": ["A welcoming, supervised daily routine", "Time for play, meals and rest", "Warm communication with families"],
         "activities": ["Indoor play and creative choices", "Quiet stories and rest time", "Gentle group activities"],
         "icon": "bi-house-heart-fill",
         "theme": "pink"
+      },
+      {
+        "id": "homework-club",
+        "name": "Homework Club",
+        "schedule": "evening",
+        "intro": "Homework Club classes are conducted in the evening, giving students a calm, supportive place to complete their schoolwork.",
+        "highlights": ["Guidance while working through homework", "A calm and focused study environment", "Support to build independent study habits"],
+        "activities": ["Homework support", "Reading and revision", "Organising school tasks"],
+        "icon": "bi-journal-check",
+        "theme": "green"
       }
     ],
     "skills": [

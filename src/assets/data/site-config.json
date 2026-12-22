@@ -1,6 +1,5 @@
 {
   "schoolName": "CSDS Junior Junction",
-  "tagline": "The Early Years Centre",
   "phoneNumber": "+916306782014",
   "phoneDisplay": "63067 82014",
   "whatsappNumber": "916306782014",
@@ -16,5 +15,5 @@
     "youtube": "",
     "googleMaps": ""
   },
-  "programs": ["Playgroup", "Nursery", "Junior KG", "Senior KG", "Day Care"]
+  "programs": ["Playgroup", "Nursery", "Junior KG", "Senior KG", "Day Care", "Homework Club"]
 }

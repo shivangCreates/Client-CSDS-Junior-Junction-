@@ -9,11 +9,11 @@
     "imageAlt": "Two CSDS Junior Junction children create artwork and a colourful rocket together."
   },
   "centreHead": {
-    "eyebrow": "Welcome to CSD Sahara Junior Junction",
+    "eyebrow": "Welcome to CSDS Junior Junction",
     "title": "A nurturing beginning for every child",
-    "intro": "With over 18 years of experience working with young children, our Centre Head believes every child deserves a safe, joyful and nurturing environment in which to learn, explore and grow. At CSD Sahara, Sector C, Aliganj, we focus on holistic development through play-based learning, creativity, confidence-building and essential life skills.",
+    "intro": "With over 18 years of experience working with young children, our Centre Head believes every child deserves a safe, joyful and nurturing environment in which to learn, explore and grow. At CSDS Junior Junction in Sector C, Aliganj, we focus on holistic development through play-based learning, creativity, confidence-building and essential life skills.",
     "name": "Monica Chaturvedi",
-    "role": "CSD Sahara Junior Junction",
+    "role": "CSDS Junior Junction",
     "image": "/assets/centre-head-portrait.png"
   },
   "programs": [
@@ -55,11 +55,18 @@
     },
     {
       "name": "Day Care",
-      "age": "Ages 2–6",
       "description": "A caring, comfortable space for play, rest and connection throughout the day.",
       "theme": "pink",
       "image": "/assets/WhatsApp Image 2026-12-12 at 11.52.38 AM.jpeg",
       "imageAlt": "The school's colourful daycare room with child-sized beds and a soft play mat.",
+      "imageFit": "cover"
+    },
+    {
+      "name": "Homework Club",
+      "description": "Homework Club classes are conducted in the evening, with a calm and supportive place to complete schoolwork.",
+      "theme": "green",
+      "image": "/assets/facility-library.jpg",
+      "imageAlt": "A welcoming library space with books for reading and study.",
       "imageFit": "cover"
     }
   ],
@@ -189,7 +196,7 @@
   "faqs": [
     {
       "question": "What are the school timings?",
-      "answer": "Our school day runs from 9:00 AM to 12:00 PM. Day care is available from 9:00 AM to 7:00 PM."
+      "answer": "Our school day runs from 9:00 AM to 12:00 PM. Day care is available from 9:00 AM to 7:00 PM. Homework Club classes are conducted in the evening."
     },
     {
       "question": "How can I choose the right program?",

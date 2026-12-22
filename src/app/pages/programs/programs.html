@@ -33,16 +33,29 @@
               <span class="site-page__icon" [class]="'site-page__icon site-page__icon--' + program.theme">
                 <i class="bi" [class]="program.icon" aria-hidden="true"></i>
               </span>
-              <div><p class="site-page__eyebrow">{{ program.age }}</p><h2>{{ program.name }}</h2></div>
+              <div>
+                @if (program.age) {
+                  <p class="site-page__eyebrow">{{ program.age }}</p>
+                }
+                <h2>{{ program.name }}</h2>
+              </div>
             </div>
             <p class="site-page__lead">{{ program.intro }}</p>
             <div class="programs-page__meta">
               <div><i class="bi bi-clock-fill" aria-hidden="true"></i><strong>Timings</strong>
                 @if (siteConfig(); as settings) {
-                  <span>{{ program.schedule === 'daycare' ? settings.timings.daycare : settings.timings.school }}</span>
+                  @if (program.schedule === 'daycare') {
+                    <span>{{ settings.timings.daycare }}</span>
+                  } @else if (program.schedule === 'evening') {
+                    <span>Classes are conducted in the evening.</span>
+                  } @else {
+                    <span>{{ settings.timings.school }}</span>
+                  }
                 }
               </div>
-              <div><i class="bi bi-people-fill" aria-hidden="true"></i><strong>Age group</strong><span>{{ program.age }}</span></div>
+              @if (program.age) {
+                <div><i class="bi bi-people-fill" aria-hidden="true"></i><strong>Age group</strong><span>{{ program.age }}</span></div>
+              }
             </div>
             <div class="programs-page__detail-columns">
               <div>

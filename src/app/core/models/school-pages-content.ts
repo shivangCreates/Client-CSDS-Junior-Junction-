@@ -1,4 +1,4 @@
-export type SchoolProgramSchedule = 'school' | 'daycare';
+export type SchoolProgramSchedule = 'school' | 'daycare' | 'evening';
 export type GalleryCategory = 'Classroom' | 'Events' | 'Celebrations' | 'Annual Day';
 
 export interface SchoolPagesContent {
@@ -27,7 +27,7 @@ export interface SchoolPagesContent {
     items: Array<{
       id: string;
       name: string;
-      age: string;
+      age?: string;
       schedule: SchoolProgramSchedule;
       intro: string;
       highlights: string[];

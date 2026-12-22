@@ -1,6 +1,6 @@
 # CSDS Junior Junction
 
-A responsive Angular website for CSDS Junior Junction – The Early Years Centre. The site includes a playful home page, school information, programs, facilities, photo gallery, events, admissions enquiry, contact options and a custom not-found page.
+A responsive Angular website for CSDS Junior Junction. The site includes a playful home page, school information, programs, facilities, photo gallery, events, admissions enquiry, contact options and a custom not-found page.
 
 ## Requirements
 
@@ -21,7 +21,7 @@ Open `http://localhost:4200`. The development server reloads when application fi
 - Update contact information, schedules and social links in `src/assets/data/site-config.json`.
 - Update home page text, programs, counters, FAQs and testimonials in `src/assets/data/home-content.json`.
 - Update About, Programs, Facilities, Gallery, Events, Admissions and Contact content in `src/assets/data/school-pages.json`.
-- Add school photos under `public/assets`; data entries refer to those files by name. `logo-transparent.png` is the transparent school logo supplied by the client; `logo.jpeg` is retained as the previous source image.
+- Add school photos under `public/assets`; data entries refer to those files by name. `logo-mark.png` is the tagline-free flower-and-CSDS mark used by the site and favicon; the original logo files are retained as source images.
 - The family photo in the home-page “Why parents choose us” section is by The Amrit Dev on [Pexels](https://www.pexels.com/photo/charming-outdoor-family-photoshoot-with-child-36045989/) and is credited beside the image.
 
 Some copy, event dates, metrics, staff details and facility descriptions are draft placeholders marked with TODO notes. Confirm them with the school before publishing. The full address, email, YouTube, Google Maps and approved school video are not yet provided.

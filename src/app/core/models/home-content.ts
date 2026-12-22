@@ -18,7 +18,7 @@ export interface HomeContent {
   };
   programs: Array<{
     name: string;
-    age: string;
+    age?: string;
     description: string;
     theme: string;
     image: string;

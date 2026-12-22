@@ -1,6 +1,5 @@
 export interface SiteConfig {
   schoolName: string;
-  tagline: string;
   phoneNumber: string;
   phoneDisplay: string;
   whatsappNumber: string;

@@ -43,7 +43,7 @@
     <section class="home__centre-head home__section" aria-labelledby="home-centre-head-title">
       <div class="home__container home__centre-head-layout">
         <figure class="home__centre-head-photo home-reveal">
-          <img [src]="data.centreHead.image" alt="Monica Chaturvedi, Centre Head at CSD Sahara Junior Junction" width="768" height="768" loading="lazy" decoding="async">
+          <img [src]="data.centreHead.image" alt="Monica Chaturvedi, Centre Head at CSDS Junior Junction" width="768" height="768" loading="lazy" decoding="async">
         </figure>
         <div class="home__centre-head-copy home-reveal">
           <p class="home__eyebrow">{{ data.centreHead.eyebrow }}</p>
@@ -79,7 +79,9 @@
                   decoding="async"
                 />
               </div>
-              <p class="home__program-age">{{ program.age }}</p>
+              @if (program.age) {
+                <p class="home__program-age">{{ program.age }}</p>
+              }
               <h3>{{ program.name }}</h3>
               <p class="home__program-description">{{ program.description }}</p>
               <a class="home__text-link" routerLink="/programs" [attr.aria-label]="'Explore ' + program.name">
