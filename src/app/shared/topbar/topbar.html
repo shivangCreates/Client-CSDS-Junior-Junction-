@@ -29,19 +29,21 @@
             <i class="bi bi-instagram" aria-hidden="true"></i>
           </a>
         }
-        @if (site.socialLinks.youtube) {
-          <a class="topbar__social topbar__social--youtube" [href]="site.socialLinks.youtube" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-            <i class="bi bi-youtube" aria-hidden="true"></i>
-          </a>
-        }
         @if (site.whatsappNumber) {
           <a class="topbar__social topbar__social--whatsapp" [href]="whatsappUrl" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
             <i class="bi bi-whatsapp" aria-hidden="true"></i>
           </a>
         }
-        @if (site.socialLinks.googleMaps) {
-          <a class="topbar__social topbar__social--maps" [href]="site.socialLinks.googleMaps" target="_blank" rel="noopener noreferrer" aria-label="Find us on Google Maps">
-            <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+        @if (site.socialLinks.youtube) {
+          <a
+            class="topbar__social topbar__social--youtube"
+            [href]="site.socialLinks.youtube"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="CSDS Junior Junction on YouTube"
+            title="CSDS Junior Junction on YouTube"
+          >
+            <i class="bi bi-youtube" aria-hidden="true"></i>
           </a>
         }
       </nav>

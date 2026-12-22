@@ -890,22 +890,35 @@
   box-shadow: var(--shadow-card);
 }
 
-.gallery-page__video-art {
-  display: grid;
-  min-height: 12rem;
-  place-items: center;
+.gallery-page__video-frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
   border-radius: 1.3rem;
-  color: var(--color-white);
-  background: linear-gradient(135deg, var(--color-blue), #78a8e8);
-  font-size: 4.5rem;
+  background: #000 url('https://i.ytimg.com/vi/oGfHJ2STzDI/hqdefault.jpg') center / cover no-repeat;
 }
 
 .gallery-page__video h2 {
   margin-bottom: 0.7rem;
 }
 
-.gallery-page__video p:last-child {
+.gallery-page__video p:not(.site-page__eyebrow) {
   color: var(--color-muted);
+}
+
+.gallery-page__video-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+  color: var(--color-blue);
+  font-weight: 800;
+  text-underline-offset: 0.2em;
+
+  .bi-youtube {
+    color: #ff0000;
+  }
 }
 
 .gallery-page__lightbox {
@@ -1459,10 +1472,6 @@
 
   .gallery-page__video {
     grid-template-columns: 1fr;
-  }
-
-  .gallery-page__video-art {
-    min-height: 9rem;
   }
 
   .gallery-page__lightbox-panel {

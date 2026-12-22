@@ -83,10 +83,6 @@
   color: #128c7e;
 }
 
-.topbar__social--maps {
-  color: #4285f4;
-}
-
 @media (max-width: 760px) {
   .topbar__inner {
     width: min(100% - 1.25rem, var(--content-width));
