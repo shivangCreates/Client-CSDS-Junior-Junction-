@@ -27,8 +27,8 @@ export class GalleryPage {
 
   constructor() {
     inject(SeoService).setPage(
-      'Gallery',
-      'Browse classroom moments, learning spaces and celebrations at CSDS Junior Junction.',
+      'Preschool Gallery',
+      'Browse classroom moments, learning spaces and celebrations at CSDS Junior Junction preschool in Aliganj, Lucknow.',
       '/gallery',
     );
   }

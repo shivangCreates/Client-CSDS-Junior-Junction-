@@ -52,8 +52,8 @@ export class AdmissionsPage {
 
   constructor() {
     inject(SeoService).setPage(
-      'Admissions',
-      'Learn about the admissions steps and send a demo enquiry to CSDS Junior Junction.',
+      'Preschool Admissions in Aliganj',
+      'Learn about Playgroup, Nursery, Junior KG and Senior KG admissions at CSDS Junior Junction in Aliganj, Lucknow.',
       '/admissions',
     );
   }

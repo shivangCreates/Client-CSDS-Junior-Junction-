@@ -23,8 +23,8 @@ export class ProgramsPage {
 
   constructor() {
     inject(SeoService).setPage(
-      'Programs',
-      'Explore Playgroup, Nursery, Junior KG, Senior KG and Day Care at CSDS Junior Junction.',
+      'Preschool Programs in Aliganj',
+      'Explore Playgroup, Nursery, Junior KG, Senior KG, Day Care and evening Homework Club classes at CSDS Junior Junction in Aliganj, Lucknow.',
       '/programs',
     );
   }

@@ -17,8 +17,8 @@ export class FacilitiesPage {
 
   constructor() {
     inject(SeoService).setPage(
-      'Why Choose Us & Facilities',
-      'Explore the learning spaces, care practices and facilities at CSDS Junior Junction.',
+      'Preschool Facilities in Aliganj',
+      'Explore the learning spaces, care practices and facilities at CSDS Junior Junction preschool in Aliganj, Lucknow.',
       '/facilities',
     );
   }

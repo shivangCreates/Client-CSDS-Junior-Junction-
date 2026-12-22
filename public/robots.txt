@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: Replace the example domain with the live production domain.
-Sitemap: https://csdsjuniorjunction.example/sitemap.xml
+Sitemap: https://www.csdsjuniorjunction.org/sitemap.xml

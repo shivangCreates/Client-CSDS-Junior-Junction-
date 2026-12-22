@@ -17,8 +17,8 @@ export class AboutPage {
 
   constructor() {
     inject(SeoService).setPage(
-      'About Us',
-      'Discover the story, early-years approach and caring team at CSDS Junior Junction.',
+      'Our Preschool in Aliganj',
+      'Learn about CSDS Junior Junction, our early-learning approach and caring team in Aliganj, Lucknow.',
       '/about',
     );
   }

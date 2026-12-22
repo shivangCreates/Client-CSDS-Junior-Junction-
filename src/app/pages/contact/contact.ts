@@ -37,8 +37,8 @@ export class ContactPage {
 
   constructor() {
     inject(SeoService).setPage(
-      'Contact',
-      'Contact CSDS Junior Junction to ask a question or arrange a school visit.',
+      'Contact Our School in Aliganj',
+      'Contact CSDS Junior Junction in Aliganj, Lucknow, or find us at SP-19, Sector C, Chetan Vihar. Call 63067 82014 to arrange a visit.',
       '/contact',
     );
   }

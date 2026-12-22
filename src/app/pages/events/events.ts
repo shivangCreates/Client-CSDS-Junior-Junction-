@@ -24,8 +24,8 @@ export class EventsPage {
 
   constructor() {
     inject(SeoService).setPage(
-      'Events & News',
-      'See upcoming school events and past celebrations at CSDS Junior Junction.',
+      'Events at Our Preschool',
+      'See upcoming school events and past celebrations at CSDS Junior Junction in Aliganj, Lucknow.',
       '/events',
     );
   }

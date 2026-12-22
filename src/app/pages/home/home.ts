@@ -46,8 +46,8 @@ export class HomePage implements AfterViewChecked, OnDestroy {
 
   constructor() {
     inject(SeoService).setPage(
-      'Home',
-      'Discover joyful early learning, playgroup, nursery, kindergarten and day care at CSDS Junior Junction.',
+      'Preschool in Aliganj, Lucknow',
+      'CSDS Junior Junction is a preschool in Aliganj, Lucknow, offering Playgroup, Nursery, Junior KG, Senior KG, Day Care and evening Homework Club classes.',
       '/',
     );
   }

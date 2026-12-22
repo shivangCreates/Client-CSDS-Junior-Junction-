@@ -24,7 +24,7 @@ Open `http://localhost:4200`. The development server reloads when application fi
 - Add school photos under `public/assets`; data entries refer to those files by name. `logo-mark.png` is the tagline-free flower-and-CSDS mark used by the site and favicon; the original logo files are retained as source images.
 - The family photo in the home-page “Why parents choose us” section is by The Amrit Dev on [Pexels](https://www.pexels.com/photo/charming-outdoor-family-photoshoot-with-child-36045989/) and is credited beside the image.
 
-Some copy, event dates, metrics, staff details and facility descriptions are draft placeholders marked with TODO notes. Confirm them with the school before publishing. The full address, email, YouTube, Google Maps and approved school video are not yet provided.
+Some copy, event dates, metrics, staff details and facility descriptions are draft placeholders marked with TODO notes. Confirm them with the school before publishing. The school address and phone are configured; email, YouTube and an approved school video have not been provided.
 
 The admissions form currently returns a local demo reference only and does not transmit or persist personal information. Connect it to an approved secure admissions service before collecting real enquiries. The contact form prepares a WhatsApp message; the visitor must review and send it.
 
@@ -46,4 +46,4 @@ Build the project and publish the contents of `dist/csds-junior-junction/browser
 - **Firebase Hosting:** set the hosting public directory to the browser output and add a rewrite of `**` to `/index.html`.
 - **cPanel / Apache:** upload the browser output and configure `.htaccess` to route non-file requests to `index.html`.
 
-Before going live, replace the example domain in `public/sitemap.xml` and `public/robots.txt`, confirm all TODO content, set the verified address and contact information, and configure a production backend for admissions.
+Verify the domain in Google Search Console, submit `https://www.csdsjuniorjunction.org/sitemap.xml`, claim and complete the Google Business Profile, confirm all TODO content, and configure a production backend for admissions.
