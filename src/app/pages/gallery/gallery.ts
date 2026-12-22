@@ -18,6 +18,7 @@ export class GalleryPage {
   readonly loadError = this.pages.loadError;
   readonly selectedCategory = signal('All');
   readonly activeImage = signal<GalleryItem | null>(null);
+  readonly videoStarted = signal(false);
   readonly filteredImages = computed(() => {
     const images = this.content()?.gallery.items ?? [];
     const category = this.selectedCategory();
@@ -36,6 +37,10 @@ export class GalleryPage {
   selectCategory(category: string): void {
     this.selectedCategory.set(category);
     this.activeImage.set(null);
+  }
+
+  playVideo(): void {
+    this.videoStarted.set(true);
   }
 
   openImage(image: GalleryItem): void {

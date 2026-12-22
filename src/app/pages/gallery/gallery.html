@@ -35,15 +35,35 @@
     <section class="site-page__section site-page__section--tint">
       <div class="site-page__container">
         <div class="gallery-page__video" appScrollReveal>
-          <iframe
-            class="gallery-page__video-frame"
-            src="https://www.youtube-nocookie.com/embed/oGfHJ2STzDI"
-            title="A glimpse of our happy kids at CSDS Junior Junction Preschool and Daycare, Lucknow"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="encrypted-media; picture-in-picture"
-            allowfullscreen
-          ></iframe>
+          <div class="gallery-page__video-media">
+            @if (videoStarted()) {
+              <iframe
+                class="gallery-page__video-frame"
+                src="https://www.youtube-nocookie.com/embed/oGfHJ2STzDI?autoplay=1"
+                title="A glimpse of our happy kids at CSDS Junior Junction Preschool and Daycare, Lucknow"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+            } @else {
+              <button
+                class="gallery-page__video-poster"
+                type="button"
+                aria-label="Play the CSDS Junior Junction video"
+                (click)="playVideo()"
+              >
+                <img
+                  src="https://i.ytimg.com/vi/oGfHJ2STzDI/hqdefault.jpg"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="gallery-page__video-play" aria-hidden="true">
+                  <i class="bi bi-play-fill"></i>
+                </span>
+              </button>
+            }
+          </div>
           <div>
             <p class="site-page__eyebrow">See a little more</p>
             <h2>A glimpse of our happy kids</h2>
